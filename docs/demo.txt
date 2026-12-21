@@ -1,0 +1,12 @@
+Notepad on Linux
+================
+A native C++20 / Qt Widgets rebuild of Windows Notepad.
+
+Tabs, menus, find and replace, zoom, word wrap and themes.
+The rounded 8 px window frame follows the WinTerminal helper.
+
+Café — naïve — résumé
+Encoding and line endings are preserved when you save.
+
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy dog.

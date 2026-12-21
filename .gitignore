@@ -1,0 +1,22 @@
+# Build output
+build/
+build*/
+build*.log
+*.user
+
+# Local extraction artifacts and the original Microsoft packages.
+# They are not needed to build; data/notepad_en.json and assets/ are included.
+*.Msixbundle
+*.msixbundle
+*.Msix
+*.msix
+*.Appx
+*.appx
+extracted/
+
+# Third-party reference clone used only while researching the PRI format.
+tools/PriTools/
+
+# Python cache
+__pycache__/
+*.pyc
